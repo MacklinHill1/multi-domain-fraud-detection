@@ -2,8 +2,8 @@ import joblib
 from pathlib import Path
 
 # Locate the saved machine learning model
-PROJECT_DIR = Path(__file__).resolve().parents[3]
-MODEL_PATH = PROJECT_DIR / "backend" / "models" / "review_detector.joblib"
+BASE_DIR = Path(__file__).resolve().parents[2]  # the backend folder
+MODEL_PATH = BASE_DIR / "models" / "review_detector.joblib"
 
 class ReviewDetector:
     def __init__(self):
