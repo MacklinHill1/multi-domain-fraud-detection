@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.output
+.wrangler
+.vinxi
+.oj-cache
+.vercel
